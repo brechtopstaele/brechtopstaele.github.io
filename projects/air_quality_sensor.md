@@ -1,6 +1,5 @@
 ---
 layout: default
-accent: teal
 title: ESP32 air quality sensor with Home Assistant
 permalink: /projects/air-quality-sensor/
 ---

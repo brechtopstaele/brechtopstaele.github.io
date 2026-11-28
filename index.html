@@ -1,105 +1,364 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Brecht Opstaele — V&amp;V Engineer, Space Systems</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brecht Opstaele — Firmware Engineer</title>
+  <meta name="description" content="Firmware Engineer with a focus on STM32/C, automation in Python, and space systems. Projects in OTA for CubeSats, QUIC traffic analysis, and embedded automation." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2740%27 fill=%27%23c8f060%27/%3E%3C/svg%3E" />
+  <meta property="og:title" content="Brecht Opstaele — Firmware Engineer" />
+  <meta property="og:description" content="Embedded systems, automation, devOps and fascination for space." />
+  <meta property="og:type" content="website" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Brecht Opstaele",
+    "jobTitle":"Firmware Engineer",
+    "url":"https://brechtopstaele.github.io/",
+    "knowsLanguage":["nl","en","fr","de"]
+  }
+  </script>
 </head>
-<body id="top">
-<nav><div class="wrap">
-<a class="logo" href="#top">Brecht<i></i></a>
-<ul><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#photography">Photography</a></li></ul>
-</div></nav>
+<body>
+  <div id="boot-loader" aria-hidden="true">
+    <span class="boot-mark">Brecht Opstaele</span>
+  </div>
 
-<header class="hero"><div class="wrap">
-<div>
-<h1>Brecht Opstaele</h1>
-<p class="lead">Engineer verifying and validating satellites, with a firmware background in STM32, MQTT sensor networks and CI/CD pipelines. Space systems are my field, and turning manual chores into scripts is my habit.</p>
-<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://www.linkedin.com/in/brecht-opstaele/">LinkedIn</a><a class="btn" href="https://github.com/brechtopstaele">GitHub</a></div>
-</div>
-<div class="tiles" aria-label="Quick facts">
-<div class="tile t1">V&amp;V Engineer<small>Satellite verification and validation at Ectro</small></div>
-<div class="tile t2">R&amp;D Firmware Engineer<small>Previously at Summa NV</small></div>
-<div class="tile t3">Space Studies<small>Advanced Master, magna cum laude. Thesis on an OTA update system for a 3U CubeSat.</small></div>
-<div class="tile t4">Industrial Engineering<small>Electronics &amp; ICT, cum laude</small></div>
-<div class="tile t5">STM32, Python, MQTT<small>Embedded systems and automation</small></div>
-</div>
-</div></header>
+  <header class="container reveal" style="--reveal-delay: 0.05s">
+    <!-- Navigation Bar -->
+    <nav class="bo-nav" aria-label="Primary">
+      <div class="bo-nav__inner">
+        <!-- Site brand (optional) -->
+        <a class="bo-nav__brand" href="/index.html">Brecht Opstaele</a>
 
-<section id="about"><div class="wrap"><div class="about">
-<h2>About me</h2>
-<p class="ph">[Placeholder: a short personal paragraph goes here. What you work on, what drives you, what you’re looking for.]</p>
-</div></div></section>
+        <!-- Mobile menu toggle (no JS; pure CSS) -->
+        <input type="checkbox" id="bo-nav-toggle" class="bo-nav__toggle" aria-label="Toggle menu">
+        <label for="bo-nav-toggle" class="bo-nav__hamburger" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </label>
 
-<section id="experience"><div class="wrap">
-<h2>Experience</h2><p class="sub">Work, volunteering and studies.</p>
-<div class="cols">
-<div>
-<h3>Work</h3>
-<ul class="tl">
-<li style="--c:var(--teal)"><span class="when">August 2026 to present</span><b>V&amp;V Engineer, Ectro</b><p>Verification and validation of satellites.</p></li>
-<li style="--c:var(--violet)"><span class="when">2024 to July 2026</span><b>R&amp;D Firmware Engineer, Summa NV</b><p>STM32 (C), Python automation, MQTT sensor setup, Azure DevOps pipelines, VMs and Docker, Beckhoff PLC.</p></li>
-<li style="--c:var(--coral)"><span class="when">2018 to present</span><b>Event Photographer, Freelance</b><p>Events from local parties to festivals and clubs.</p></li>
-<li style="--c:var(--teal)"><span class="when">2021</span><b>Student job, KU Leuven</b><p>Built a math exercise platform using YAML-like code and LaTeX.</p></li>
-</ul>
-<h3>Volunteering</h3>
-<ul class="tl">
-<li style="--c:var(--sun)"><span class="when">2025 to present</span><b>District Commissioner, Scouts en Gidsen Vlaanderen</b><p>First-line support for eight scout groups; organising meetings and cross-group events.</p></li>
-<li style="--c:var(--pink)"><span class="when">2019 to 2024</span><b>Group Leader, Scouts ’t Hoekske</b><p>Administration, communication and website; finances; guiding leaders; liaising with the municipality for a new building.</p></li>
-<li style="--c:var(--teal)"><span class="when">2018 to 2025</span><b>Leader, Scouts ’t Hoekske</b><p>Giving kids an enjoyable Saturday morning and organising camps and events.</p></li>
-</ul>
-</div>
-<div>
-<h3>Education</h3>
-<ul class="tl">
-<li style="--c:var(--violet)"><span class="when">2023 to 2024</span><b>Advanced Master of Space Studies, KU Leuven</b><p>Magna cum laude. Thesis: design and implementation of a robust, flexible OTA update system for a 3U CubeSat.</p></li>
-<li style="--c:var(--coral)"><span class="when">2018 to 2023</span><b>Master of Engineering Technology: Electronics &amp; ICT, KU Leuven</b><p>Cum laude. Thesis: QUIC traffic analysis to uniquely identify devices and services.</p></li>
-<li style="--c:var(--sun)"><span class="when">2012 to 2018</span><b>Latin–Mathematics, Emmaüsinstituut</b><p>General secondary education combining classical studies with STEM subjects.</p></li>
-</ul>
-</div>
-</div>
-</div></section>
+        <!-- Menu links -->
+        <ul class="bo-nav__links">
+          <li><a href="/index.html" class="bo-tab bo-tab--active">Home</a></li>
+          <li><a href="/index.html">About Me</a></li>
+          <li><a href="/#projects">Projects</a></li>
+          <li><a href="/#photography">Photography</a></li>
+        </ul>
+      </div>
+    </nav>
 
-<section id="projects"><div class="wrap">
-<h2>Projects</h2><p class="sub">Home labs, side projects and two theses.</p>
-<div class="grid">
-<article class="card t"><div class="tags"><span class="tag">Embedded</span><span class="tag">Home Assistant</span></div><h3>ESP32 air quality sensor</h3><p>An ESP32 with an air quality sensor, showing readings in Home Assistant running on Proxmox.</p><a class="go" href="https://brechtopstaele.github.io/projects/air-quality-sensor/">View project</a></article>
-<article class="card s"><div class="tags"><span class="tag">Embedded</span><span class="tag">MQTT</span><span class="tag">Grafana</span></div><h3>ESP32 temperature and current sensors</h3><p>ESP32s with temperature and current sensors, shown in a Grafana dashboard via MQTT and Docker.</p><a class="go" href="https://brechtopstaele.github.io/projects/temp-and-curr-sensors/">View project</a></article>
-<article class="card p"><div class="tags"><span class="tag">Python</span><span class="tag">Flask</span></div><h3>WhatToPack</h3><p>A travel packing assistant built with Flask.</p><a class="go" href="https://github.com/brechtopstaele/WhatToPack">View repo</a></article>
-<article class="card v"><div class="tags"><span class="tag">Thesis</span><span class="tag">CubeSat</span></div><h3>OTA update system for CubeSats</h3><p>Resilient over-the-air update strategies tailored to the constraints of small satellites.</p><a class="go" href="https://kuleuven.limo.libis.be/discovery/fulldisplay?context=L&amp;vid=32KUL_KUL:KULeuven&amp;docid=alma9994890774601488">View thesis</a></article>
-<article class="card c"><div class="tags"><span class="tag">Thesis</span><span class="tag">Networking</span></div><h3>QUIC traffic identification</h3><p>Identifying devices and services from QUIC flow features and patterns.</p><a class="go" href="https://kuleuven.limo.libis.be/discovery/fulldisplay?docid=alma9993576329301488&amp;context=L&amp;vid=32KUL_KUL:KULeuven&amp;search_scope=All_Content&amp;tab=all_content_tab&amp;lang=en">View thesis</a></article>
-</div>
-</div></section>
+    <section class="hero mt-2">
+      <h1 class="m-0">Brecht Opstaele</h1>
+      <p class="lead mt-1 mb-2">Firmware Engineer • Embedded systems • Automation • Space enthusiast</p>
+      <p class="about-text mb-2">I build and automate embedded systems — from STM32 firmware and MQTT sensor networks to CI/CD pipelines — with a background in space systems engineering and a habit of turning manual chores into scripts.</p>
+      <div class="cluster">
+        <a class="button green" href="https://github.com/brechtopstaele" target="_blank" rel="noopener">GitHub</a>
+        <a class="button cyan" href="https://www.linkedin.com/in/brecht-opstaele/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </header>
 
-<section id="skills"><div class="wrap">
-<h2>Skills</h2><p class="sub">What I work with day to day.</p>
-<div class="skills">
-<div class="sk" style="background:var(--teal)"><h3>Embedded and firmware</h3><ul><li>C / STM32</li><li>MQTT</li><li>Beckhoff PLC</li></ul></div>
-<div class="sk" style="background:var(--sun)"><h3>Automation and tooling</h3><ul><li>Python</li><li>Docker &amp; VMs</li><li>Azure DevOps</li></ul></div>
-<div class="sk" style="background:var(--pink)"><h3>Core strengths</h3><ul><li>Problem solving</li><li>Critical thinking</li><li>Teamwork</li><li>Quick learner</li><li>Optimizing &amp; automating</li></ul></div>
-<div class="sk" style="background:var(--coral)"><h3>Languages</h3><ul><li>Dutch</li><li>English</li><li>French</li><li>German</li></ul></div>
-</div>
-</div></section>
+  <main id="top">
+    <!-- Experience -->
+    <section id="experience" class="container mt-3 reveal" style="--reveal-delay: 0.12s">
+      <h2>Work experience</h2>
+      <div class="grid auto-fit">
+        <article class="card">
+          <div class="title">R&D Firmware Engineer — Summa NV</div>
+          <div class="subtitle">2024 — present</div>
+          <p>STM32 (C), Python automation, MQTT sensor setup, Azure DevOps pipelines, VMs & Docker, Beckhoff PLC.</p>
+        </article>
 
-<section id="photography"><div class="wrap"><h2>Photography</h2><p class="sub">Events, festivals and travel. Click a photo to enlarge it.</p><div class="gal"><figure><button type="button" data-i="0" aria-label="Open photo: Plankgas, March 2026"><img src="static/images/gallery/plankgas-sparklers.jpg" alt="Sparklers flanking the DJ booth in front of a crowd in Santa hats" width="1600" height="1065" loading="lazy"><figcaption>Plankgas, March 2026</figcaption></button></figure><figure><button type="button" data-i="1" aria-label="Open photo: Athomic at Highlight Festival, September 2025"><img src="static/images/gallery/athomic-red.jpg" alt="DJ with raised arm under red beams" width="1600" height="1065" loading="lazy"><figcaption>Athomic at Highlight Festival, September 2025</figcaption></button></figure><figure><button type="button" data-i="2" aria-label="Open photo: Highlight Festival, September 2025"><img src="static/images/gallery/highlight-lasers.jpg" alt="A web of red laser beams above the DJ booth" width="1065" height="1600" loading="lazy"><figcaption>Highlight Festival, September 2025</figcaption></button></figure><figure><button type="button" data-i="3" aria-label="Open photo: Highlight Festival, September 2025"><img src="static/images/gallery/highlight-yellow.jpg" alt="DJ with raised hand between rows of yellow beams" width="1065" height="1600" loading="lazy"><figcaption>Highlight Festival, September 2025</figcaption></button></figure><figure><button type="button" data-i="4" aria-label="Open photo: After Maïs Party, October 2026"><img src="static/images/gallery/after-mais-crowd.jpg" alt="Packed festival tent with warm backlight and haze" width="1600" height="1065" loading="lazy"><figcaption>After Maïs Party, October 2026</figcaption></button></figure><figure><button type="button" data-i="5" aria-label="Open photo: After Maïs Party, October 2026"><img src="static/images/gallery/after-mais-catch.jpg" alt="Man reaching for a box tossed through the air" width="1600" height="1065" loading="lazy"><figcaption>After Maïs Party, October 2026</figcaption></button></figure><figure><button type="button" data-i="6" aria-label="Open photo: Above the clouds, Austria, December 2025"><img src="static/images/gallery/austria-peak.jpg" alt="Snowy peak rising out of a sea of cloud" width="1600" height="1065" loading="lazy"><figcaption>Above the clouds, Austria, December 2025</figcaption></button></figure><figure><button type="button" data-i="7" aria-label="Open photo: Lake Bled, Slovenia"><img src="static/images/gallery/lake-bled.jpg" alt="Island church in turquoise lake surrounded by forested hills" width="1600" height="1065" loading="lazy"><figcaption>Lake Bled, Slovenia</figcaption></button></figure><figure><button type="button" data-i="8" aria-label="Open photo: Over the Alps, December 2025"><img src="static/images/gallery/austria-wing.jpg" alt="Red wingtip above snowy Alpine valleys" width="1600" height="1065" loading="lazy"><figcaption>Over the Alps, December 2025</figcaption></button></figure></div></div></section>
-<dialog class="lb" id="lb" aria-label="Photo viewer"><div class="in"><img alt=""><p></p></div><button class="ctl x" aria-label="Close">&times;</button><button class="ctl pv" aria-label="Previous photo">&#8249;</button><button class="ctl nx" aria-label="Next photo">&#8250;</button></dialog>
-<section><div class="wrap"><div class="photo">
-<div><h2>My photography</h2><p>Events, festivals and clubs. Take a look at my photography and videography services.</p></div>
-<a class="btn" href="https://brechtopstaele.rf.gd">View portfolio</a>
-</div></div></section>
+        <article class="card">
+          <div class="title">Event Photographer — Freelance</div>
+          <div class="subtitle">2018 — present</div>
+          <p>Events from local parties to festivals and clubs.</p>
+        </article>
 
-<footer><div class="wrap"><span>© Brecht Opstaele</span><span><a href="https://github.com/brechtopstaele">GitHub</a> · <a href="https://www.linkedin.com/in/brecht-opstaele/">LinkedIn</a> · <a href="#top">Back to top</a></span></div></footer>
+        <article class="card">
+          <div class="title">Student Job — KU Leuven</div>
+          <div class="subtitle">2021</div>
+          <p>Built a math exercise platform using YAML‑like code and LaTeX.</p>
+        </article>
+      </div>
+    </section>
 
-<script>
-(function(){var d=document.getElementById("lb"),im=d.querySelector("img"),cp=d.querySelector("p"),bs=[].slice.call(document.querySelectorAll(".gal button")),n=0;
-function show(i){n=(i+bs.length)%bs.length;var s=bs[n].querySelector("img");im.src=s.src;im.alt=s.alt;cp.textContent=bs[n].querySelector("figcaption").textContent}
-bs.forEach(function(b,i){b.addEventListener("click",function(){show(i);d.showModal()})});
-d.querySelector(".x").onclick=function(){d.close()};d.querySelector(".pv").onclick=function(){show(n-1)};d.querySelector(".nx").onclick=function(){show(n+1)};
-d.addEventListener("click",function(e){if(e.target===d||e.target.classList.contains("in"))d.close()});
-d.addEventListener("keydown",function(e){if(e.key==="ArrowLeft")show(n-1);if(e.key==="ArrowRight")show(n+1)});})();
-</script>
+    <!-- Volunteer Experience -->
+    <section id="volunteering" class="container mt-3 reveal" style="--reveal-delay: 0.15s">
+      <h2>Volunteer experience</h2>
+      <div class="grid auto-fit">
+        <article class="card">
+          <div class="title">District Commissioner — Scouts en Gidsen Vlaanderen</div>
+          <div class="subtitle">2025 — present</div>
+          <p>First‑line support for eight scout groups; organise meetings and cross‑group events.</p>
+        </article>
+
+        <article class="card">
+          <div class="title">Group Leader — Scouts ’t Hoekske</div>
+          <div class="subtitle">2019 — 2024</div>
+          <p>Administration, communication & website; finances; guiding leaders; liaising with the municipality for a new building.</p>
+        </article>
+
+        <article class="card">
+          <div class="title">Leader — Scouts ’t Hoekske</div>
+          <div class="subtitle">2018 — 2025</div>
+          <p>Giving kids an enjoyable Saturday morning and organising camps and events.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="container mt-3 reveal" style="--reveal-delay: 0.2s">
+      <h2>Education</h2>
+
+      <div class="edu-timeline" role="list">
+        <div class="edu-col" style="--years: 6">
+          <button class="edu-node" role="listitem" aria-expanded="false" data-target="edu-1">
+            <span class="edu-track"></span>
+            <span class="edu-dot"></span>
+            <span class="edu-pill">2012–2018</span>
+            <span class="edu-label">ASO Latin–Mathematics</span>
+          </button>
+          <div class="edu-detail" id="edu-1">
+            <div class="edu-detail__head">
+              <h3 class="title m-0">Latin–Mathematics</h3>
+              <span class="edu-meta">Emmaüsinstituut</span>
+            </div>
+            <p class="m-0 text-muted">General secondary education combining classical studies with STEM subjects.</p>
+          </div>
+        </div>
+
+        <div class="edu-col" style="--years: 5">
+          <button class="edu-node" role="listitem" aria-expanded="false" data-target="edu-2">
+            <span class="edu-track"></span>
+            <span class="edu-dot"></span>
+            <span class="edu-pill">2018–2023</span>
+            <span class="edu-label">Engineering Technology</span>
+            <span class="edu-honor">Cum laude</span>
+          </button>
+          <div class="edu-detail" id="edu-2">
+            <div class="edu-detail__head">
+              <h3 class="title m-0">Master of Engineering Technology: Electronics &amp; ICT</h3>
+              <span class="edu-meta">KU Leuven</span>
+            </div>
+            <span class="badge">Cum laude</span>
+            <p class="mb-0"><strong>Thesis:</strong> QUIC traffic analysis to uniquely identify devices and services.</p>
+          </div>
+        </div>
+
+        <div class="edu-col" style="--years: 1">
+          <button class="edu-node" role="listitem" aria-expanded="false" data-target="edu-3">
+            <span class="edu-track"></span>
+            <span class="edu-dot"></span>
+            <span class="edu-dot end"></span>
+            <span class="edu-pill">2023–2024</span>
+            <span class="edu-label">Space Studies</span>
+            <span class="edu-honor edu-honor--top">Magna cum laude</span>
+          </button>
+          <div class="edu-detail" id="edu-3">
+            <div class="edu-detail__head">
+              <h3 class="title m-0">Advanced Master of Space Studies</h3>
+              <span class="edu-meta">KU Leuven</span>
+            </div>
+            <span class="badge green">Magna cum laude</span>
+            <p class="mb-0"><strong>Thesis:</strong> Design &amp; implementation of a robust, flexible OTA update system for a 3U CubeSat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container mt-3 reveal" style="--reveal-delay: 0.24s">
+      <h2>Projects</h2>
+      <div class="grid auto-fit">
+        <article class="card">
+          <span class="project-tag">Embedded · Home Assistant</span>
+          <div class="title">ESP32 air quality and temperature sensor</div>
+          <div class="subtitle">Embedded systems and Proxmox</div>
+          <p>Setting up and using an ESP32 with an air quality sensor to show readings in Home Assistant running on Proxmox.</p>
+          <div class="cluster">
+            <a class="button" href="https://brechtopstaele.github.io/projects/air-quality-sensor/" target="_blank" rel="noopener">View Project</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="project-tag">Embedded · MQTT · Grafana</span>
+          <div class="title">ESP32 temperature and current sensors</div>
+          <div class="subtitle">Embedded systems and Docker</div>
+          <p>Setting up and using ESP32's with temperature and current sensors to show readings in a Grafana dashboard via MQTT.</p>
+          <div class="cluster">
+            <a class="button" href="https://brechtopstaele.github.io/projects/temp-and-curr-sensors/" target="_blank" rel="noopener">View Project</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="project-tag">Python · Flask</span>
+          <div class="title">WhatToPack</div>
+          <div class="subtitle">GitHub</div>
+          <p>A travel packing assistant implemented with Flask.</p>
+          <div class="cluster">
+            <a class="button" href="https://github.com/brechtopstaele/WhatToPack" target="_blank" rel="noopener">View Repo</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="project-tag">Thesis · CubeSat</span>
+          <div class="title">OTA update system for CubeSats</div>
+          <div class="subtitle">Thesis</div>
+          <p>Exploration of resilient over‑the‑air strategies tailored to small satellite constraints.</p>
+          <div class="cluster">
+            <a class="button" href="https://kuleuven.limo.libis.be/discovery/fulldisplay?context=L&vid=32KUL_KUL:KULeuven&docid=alma9994890774601488" target="_blank" rel="noopener">View Thesis</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="project-tag">Thesis · Networking</span>
+          <div class="title">QUIC traffic identification</div>
+          <div class="subtitle">Thesis</div>
+          <p>Analyzed device/service identification via QUIC flow features and patterns.</p>
+          <div class="cluster">
+            <a class="button" href="https://kuleuven.limo.libis.be/discovery/fulldisplay?docid=alma9993576329301488&context=L&vid=32KUL_KUL:KULeuven&search_scope=All_Content&tab=all_content_tab&lang=en" target="_blank" rel="noopener">View Thesis</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container mt-3 reveal" style="--reveal-delay: 0.3s">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <div class="skill-group__head">
+            <span class="skill-group__icon" aria-hidden="true">&#9881;</span>
+            <span class="skill-group__title">Embedded &amp; firmware</span>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-name">C / STM32</span><span class="skill-bar"><span style="width:85%"></span></span></li>
+            <li><span class="skill-name">MQTT</span><span class="skill-bar"><span style="width:75%"></span></span></li>
+            <li><span class="skill-name">Beckhoff PLC</span><span class="skill-bar"><span style="width:60%"></span></span></li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group__head">
+            <span class="skill-group__icon" aria-hidden="true">&#9655;</span>
+            <span class="skill-group__title">Automation &amp; tooling</span>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-name">Python</span><span class="skill-bar"><span style="width:85%"></span></span></li>
+            <li><span class="skill-name">Docker &amp; VMs</span><span class="skill-bar"><span style="width:75%"></span></span></li>
+            <li><span class="skill-name">Azure DevOps</span><span class="skill-bar"><span style="width:65%"></span></span></li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group__head">
+            <span class="skill-group__icon" aria-hidden="true">&#9737;</span>
+            <span class="skill-group__title">Core strengths</span>
+          </div>
+          <div class="skill-tags">
+            <span class="badge">Problem solving</span>
+            <span class="badge">Critical thinking</span>
+            <span class="badge">Teamwork</span>
+            <span class="badge">Quick learner</span>
+            <span class="badge">Optimizing &amp; automating</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group__head">
+            <span class="skill-group__icon" aria-hidden="true">&#9990;</span>
+            <span class="skill-group__title">Languages</span>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-name">Dutch</span><span class="skill-bar"><span style="width:100%"></span></span></li>
+            <li><span class="skill-name">English</span><span class="skill-bar"><span style="width:90%"></span></span></li>
+            <li><span class="skill-name">French</span><span class="skill-bar"><span style="width:60%"></span></span></li>
+            <li><span class="skill-name">German</span><span class="skill-bar"><span style="width:30%"></span></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="photography" class="container mt-3 reveal" style="--reveal-delay: 0.36s">
+      <div class="image-container card">
+        <img class="rounded" src="/static/images/2025-12-02-BZ6_1034.jpg" alt="Mountain peak in the clouds">
+        <div class="image-overlay">
+          <div class="title">My Photography</div>
+          <div class="subtitle">Take a look at my photography and videography services.</div>
+          <a class="button" href="https://brechtopstaele.rf.gd">Take a look</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div class="footer-row">
+      <div>
+        <span class="badge">v1.0</span>
+        <span class="ml-1">© <span id="year"></span> Brecht Opstaele</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/brechtopstaele" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/brecht-opstaele/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Boot loader: hide once page is ready
+    window.addEventListener('load', () => {
+      const loader = document.getElementById('boot-loader');
+      setTimeout(() => loader.classList.add('is-hidden'), 350);
+      setTimeout(() => loader.remove(), 900);
+    });
+
+    // Education timeline: click to toggle, auto-open on scroll into view
+    const eduCols = document.querySelectorAll('.edu-col');
+
+    eduCols.forEach(col => {
+      const node = col.querySelector('.edu-node');
+      const detail = col.querySelector('.edu-detail');
+      node.addEventListener('click', () => {
+        const isOpen = node.getAttribute('aria-expanded') === 'true';
+        node.setAttribute('aria-expanded', String(!isOpen));
+        detail.classList.toggle('is-open', !isOpen);
+      });
+    });
+
+    if ('IntersectionObserver' in window) {
+      const eduObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            eduCols.forEach((col, i) => {
+              const node = col.querySelector('.edu-node');
+              const detail = col.querySelector('.edu-detail');
+              setTimeout(() => {
+                node.setAttribute('aria-expanded', 'true');
+                detail.classList.add('is-open');
+              }, i * 180);
+            });
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.35 });
+
+      const eduTimeline = document.querySelector('.edu-timeline');
+      if (eduTimeline) eduObserver.observe(eduTimeline);
+    } else {
+      eduCols.forEach(col => {
+        col.querySelector('.edu-node').setAttribute('aria-expanded', 'true');
+        col.querySelector('.edu-detail').classList.add('is-open');
+      });
+    }
+  </script>
 </body>
 </html>

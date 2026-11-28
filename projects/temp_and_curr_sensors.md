@@ -1,6 +1,5 @@
 ---
 layout: default
-accent: sun
 title: ESP32 Temperature & Current Sensors with Grafana container
 permalink: /projects/temp-and-curr-sensors/
 ---
