@@ -115,3 +115,4 @@ dialog.lb::backdrop{background:rgba(19,14,43,.94)}
 .prose pre code{background:none;padding:0;color:inherit}
 .prose hr{border:0;border-top:2px solid var(--line);margin:40px 0}
 .sitefoot{text-align:center}
+#photography .photo{margin-bottom:24px}
