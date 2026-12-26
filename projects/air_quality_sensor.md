@@ -5,24 +5,24 @@ title: ESP32 air quality sensor with Home Assistant
 permalink: /projects/air-quality-sensor/
 ---
 
-# Pond & Indoor Air Quality Monitor (ESP32 + BME680 + DS18B20)
+# Pond & Indoor Air Quality Monitor (ESP32 + BME688 + DS18B20)
 
 ## Introduction
 
-This project uses an ESP32 flashed with Tasmota to measure indoor air quality using a BME680 and pond water temperature using a 10 m DS18B20 probe. Sensor data is forwarded over MQTT and visualized in Home Assistant, running inside a Proxmox VM on a repurposed PC.
+This project uses an ESP32 running ESPHome to measure indoor air quality using a BME688 and pond water temperature using a 10 m DS18B20 probe. Sensor data is forwarded over MQTT and visualized in Home Assistant, running inside a Proxmox VM on a repurposed PC.
 
 ## Hardware Setup
 
-### BME680 — Indoor Air Quality
+### BME688 — Indoor Air Quality
 
-The BME680 sensor measures:
+The BME688 sensor measures:
 
 - Temperature
 - Humidity
 - Barometric pressure
 - Gas resistance (basis for estimating indoor air quality, VOC buildup, ventilation effectiveness)
 
-It communicates over I²C, making it ideal for ESP32 + Tasmota setups. The sensor is placed indoors near the ESP32 to monitor room conditions and detect changes such as:
+It communicates over I²C, making it ideal for ESP32 + ESPHome setups. The sensor is placed indoors near the ESP32 to monitor room conditions and detect changes such as:
 
 - Poor ventilation
 - Humidity increase (cooking, showering, drying clothes)
@@ -131,4 +131,4 @@ With this data, you are able to create some nice dashboards.
 
 ## Result
 
-Together, the ESP32 + Tasmota + Home Assistant stack results in a simple, low‑maintenance, high‑accuracy sensor network.
+Together, the ESP32 + ESPHome + Home Assistant stack results in a simple, low‑maintenance, high‑accuracy sensor network.
