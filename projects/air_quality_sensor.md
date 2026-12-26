@@ -9,7 +9,7 @@ permalink: /projects/air-quality-sensor/
 
 ## Introduction
 
-This project uses an ESP32 running ESPHome to measure indoor air quality using a BME688 and pond water temperature using a 10 m DS18B20 probe. Sensor data is forwarded over MQTT and visualized in Home Assistant, running inside a Proxmox VM on a repurposed PC.
+This project uses an ESP32 running ESPHome to measure indoor air quality using a BME688 and pond water temperature using a 10 m DS18B20 probe. Sensor data is sent over the ESPHome API and visualized in Home Assistant, running inside a Proxmox VM on a repurposed PC.
 
 ## Hardware Setup
 
