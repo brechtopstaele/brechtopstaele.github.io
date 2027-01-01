@@ -30,9 +30,9 @@ h1{font:800 clamp(46px,8vw,92px)/.95 var(--head);letter-spacing:-.03em;margin:0 
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .tile{border-radius:26px;padding:20px;min-height:128px;display:flex;flex-direction:column;justify-content:flex-end;font:800 22px/1.1 var(--head);color:var(--on-bright)}
 .tile small{font:500 14px/1.3 var(--body);margin-top:6px;opacity:.85}
-.t1{background:var(--sun);border-radius:26px 26px 90px 26px}
+.t1{background:var(--sun);border-radius:26px 26px 48px 26px}
 .t2{background:var(--teal)}
-.t3{background:var(--pink);grid-row:span 2;min-height:200px;border-radius:90px 26px 26px 26px}
+.t3{background:var(--pink);grid-row:span 2;min-height:200px;border-radius:26px 90px 26px 26px}
 .t4{background:var(--violet);color:var(--on-violet)}
 .t5{background:var(--coral);grid-column:span 2;min-height:96px;border-radius:26px 90px 26px 26px}
 section{padding:56px 0}
